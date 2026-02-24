@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Windbreaker Jacket",
+    "price": 14.99,
+    "originalPrice": 29.99,
+    "description": "A stylish windbreaker jacket perfect for outdoor activities. Made with high-quality materials for durability and comfort.",
+    "image": "https://i.postimg.cc/2SNPfMqw/new-1.png",
+    "rating": 4.5,
+    "category": "Accessory"
+  },
+  {
+    "id": 2,
+    "name": "Air Jordan Zipper",
+    "price": 11.99,
+    "originalPrice": 21.99,
+    "description": "Classic Air Jordan zipper hoodie with iconic design. Comfortable and fashionable for everyday wear.",
+    "image": "https://i.postimg.cc/QtRrKttL/new-2.png",
+    "rating": 4.2,
+    "category": "Accessory"
+  },
+  {
+    "id": 3,
+    "name": "Fur Jacket",
+    "price": 4.99,
+    "originalPrice": 9.99,
+    "description": "Cozy fur jacket ideal for winter. Soft and warm, with a trendy look.",
+    "image": "https://i.postimg.cc/bNkVZPJK/new-3.png",
+    "rating": 4.0,
+    "category": "Accessory"
+  },
+  {
+    "id": 4,
+    "name": "Fleece Jacket",
+    "price": 24.99,
+    "originalPrice": 44.99,
+    "description": "Warm fleece jacket for cold weather. Lightweight yet insulating.",
+    "image": "https://i.postimg.cc/90TbwPWG/new-4.png",
+    "rating": 4.7,
+    "category": "Accessory"
+  },
+  {
+    "id": 5,
+    "name": "Floral Blouse",
+    "price": 7.99,
+    "originalPrice": 14.99,
+    "description": "Elegant floral blouse perfect for casual outings. Light and breathable fabric.",
+    "image": "https://i.postimg.cc/GhFzcjgR/new-5.png",
+    "rating": 4.3,
+    "category": "Accessory"
+  },
+  {
+    "id": 6,
+    "name": "Nike Jacket",
+    "price": 5.99,
+    "originalPrice": 12.99,
+    "description": "Sporty Nike jacket for active lifestyles. Moisture-wicking and comfortable.",
+    "image": "https://i.postimg.cc/MH8R4CSQ/new-6.png",
+    "rating": 4.1,
+    "category": "Accessory"
+  }
+]
